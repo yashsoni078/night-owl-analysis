@@ -1,0 +1,13 @@
+# Allowlist for this isolated, unstaged code-only repository.
+/*
+!/.gitignore
+!/README.md
+!/questions.md
+!/run_analysis.py
+!/test_analysis.py
+!/memo_print.py
+!/SHARING_REVIEW.md
+!/HANDOFF.md
+!/outputs/
+/outputs/*
+!/outputs/queries.sql
