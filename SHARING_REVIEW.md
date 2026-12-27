@@ -1,12 +1,12 @@
 # Local sharing review
 
-No files have been published, pushed, submitted, deployed or sent. Obtain the appropriate data owner's authorization and review the intended destination before sharing.
+This inventory describes disclosure risks. The user approved public sharing of the dashboard and report; verify the destination and actual publication status separately.
 
-This folder sits inside an existing Git repository rooted at `C:/Users/yashs`, rather than being its own repository. Do not stage, commit, or change that home-level repository. A separate project-only handoff folder is prepared using an explicit allowlist; it is not a Git repository and has not been staged. It excludes inputs and derived artifacts. Inspect the exact file list and contents before creating a separately scoped repository or sharing it later.
+The project inputs reside in a separate local workspace. This project-only Git handoff uses an explicit allowlist and excludes raw inputs and the database. It includes approved PDF reports and selected aggregate values in the dashboard regression test. Inspect the exact file list and contents before future sharing.
 
 ## Candidate code and documentation
 
-- `run_analysis.py`, `test_analysis.py`, `memo_print.py`, `SHARING_REVIEW.md`, `README.md`, and `questions.md` describe the method, brief, and local workflow. Review the brief and code for business confidentiality before sharing.
+- `run_analysis.py`, `test_analysis.py`, `test_dashboard.cjs`, `memo_print.py`, `SHARING_REVIEW.md`, `README.md`, `questions.md`, and `outputs/queries.sql` describe the method, brief, and local workflow. `test_dashboard.cjs` includes selected aggregate counts, net GMV and store-cost figures as regression expectations. `HANDOFF.md` records the isolated handoff's exact allowlist. Review the brief, SQL, code and figures for business confidentiality before sharing.
 - The workflow requires the original seven data/cost inputs locally to reproduce the results: `orders.csv`, `customers.csv`, `stores.csv`, `riders.csv`, `experiment_assignment.csv`, `cost_sheet.json`, and `cost_rider_by_hour.csv`. They are not included in the code-only handoff.
 
 ## Derived artifacts and exposure

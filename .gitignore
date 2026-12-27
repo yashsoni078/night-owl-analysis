@@ -1,13 +1,17 @@
-# Allowlist for this isolated, unstaged code-only repository.
+# Allowlist for this isolated code-focused repository.
 /*
 !/.gitignore
 !/README.md
 !/questions.md
 !/run_analysis.py
 !/test_analysis.py
+!/test_dashboard.cjs
 !/memo_print.py
+!/build_submission_report.py
 !/SHARING_REVIEW.md
 !/HANDOFF.md
 !/outputs/
 /outputs/*
 !/outputs/queries.sql
+!/outputs/CFO_memo.pdf
+!/outputs/submission_report.pdf
